@@ -1,0 +1,20 @@
+.exercise7-tabs {
+  display: flex;
+  flex-direction: column;
+}
+
+.exercise7-tab-header {
+  display: flex;
+}
+
+.exercise7-tab-header ul {
+  list-style: none;
+  display: flex;
+  padding: 0;
+  gap: 1rem;
+}
+
+.exercise7-tab-btn.active {
+  background-color: black;
+  color: white;
+}
